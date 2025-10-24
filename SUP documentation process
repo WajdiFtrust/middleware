@@ -1,0 +1,114 @@
+In this page we will cover the documentation process to unified the customer support
+
+GENERAL: APPLY TO ALL MARKETS
+Priorities:
+1 - huge impact on many users (for example: fiskaly incident/ key USERS)
+2 - middle priority
+3 - slight issue for one customer/ questions 
+Also, we have to be able to know about customers that must be prioritized because they pay for a special service.
+
+
+AUSTRIA
+Requirements:
+
+Access to ALL queues (info, support, sales)
+Tasks:
+Check all items on the queues
+For each one: understand the issue being described, create a case with subject of the issue (smart cards, QR codes, settings, etc...), set priority
+Statuses:
+On hold: I need to escalate
+Researching: I still must do something on the case
+Waiting for customer: Waiting for the customer for a confirmation that the case can be closed
+Waiting for details: Waiting on a customer for details
+
+GERMANY
+Requirements:
+
+Access to support queue
+Tasks:
+
+check outlook emails (github issue answers)
+check all items on the queue
+For each one: understand the issue being described, create a case with subject (if there is one fitting)
+Statuses:
+On hold: (open inquiry existing - awaiting answer from developers)
+Researching: answer the client/ do research
+Waiting for details: (awaiting customer reply)
+Waiting for customer: (awaiting reply to close case/ closing case later if no reply)
+
+
+ITALY
+Requirements:
+
+Access to ALL queues (info, support, sales)
+Tasks:
+
+Check outlook emails (GitHub issue answers)
+Check all items on the queues
+For each one: understand the issue being described, assign priority, edit the case title, add a case description
+Log every case in the excel file (Open Cases fiskaltrust Italy Support.xlsx)
+Work independently on the Tier 1 cases
+Inform Martin via Teams about sales cases being escalated to him
+Open GitHub issues and link them to the D365 cases for advanced developers' issues
+At 4pm during the daily meeting: inform Daniel or Marco about the Tier2+ cases being redirected to them
+Statuses:
+On hold: Awaiting answer from developers/GitHub OR case that has to stay on hold for external reasons
+Researching: The assignee is researching to solve the case on their own
+Waiting for details: Awaiting customer reply
+Waiting for customer: Awaiting customer reply to close case / closing case later if no reply
+FRANCE - Daily Support Routine
+Requirements:
+
+Start with a deep breathe and a strong mug of coffee
+Access to ALL queues (info, support, sales) 
+Access to Outlook for GitHub issue responses and external communications 
+Access to case tracking system (Excel or CRM equivalent) 
+Morning Tasks (Start of Day):
+1. Email & Communication Check
+
+Review Outlook inbox for: GitHub issue updates and developer responses 
+Customer escalations from previous day 
+Internal team communications requiring immediate attention 
+Remove unnecessary spam mail from the queue
+Check Teams/Slack for urgent messages, new release or blockers 
+2. Queue Management & Triage
+
+Check all items across info, support, and sales queues 
+For each item: Understand the root issue (technical, billing, onboarding, configuration, etc.) 
+Create/update case with clear subject line (e.g., "Signature device error", "Invoice generation issue", "POS integration Assign priority following the standard model: Priority 1: Critical impact on multiple users OR premium customers (SLA-bound) 
+Priority 2: Moderate impact or single business-critical issue 
+Priority 3: Minor issue affecting one customer or general inquiry   
+Edit case title to be descriptive and searchable 
+Add detailed case description including customer context and issue summary   
+3. Case Documentation
+
+Log every new case in the tracking spreadsheet: Open Cases fiskaltrust France Support.xlsx Include: Case ID, Customer Name, Priority, Status, Date Created, Assignee, Issue Category 
+Maintain up-to-date notes on case progression throughout the day 
+Ongoing Tasks (Throughout Day):
+4. Independent Case Resolution
+
+Work autonomously on Tier 1 cases: Configuration issues 
+Basic technical questions 
+Documentation and how-to guidance 
+Account and access problems 
+Document all actions and solutions for knowledge base 
+5. Escalation Protocol
+
+Sales cases: Notify [Wody or Frederic] via Teams immediately when escalating 
+Technical Tier 2+ cases: Open GitHub issues for developer-level problems 
+Link GitHub issues to D365 cases for traceability 
+Premium customers: Flag immediately regardless of issue complexity 
+6. Status Management
+Use consistent case statuses:
+
+On Hold: Awaiting developer response via GitHub OR external blocker (vendor, compliance authority, etc.) 
+Researching: Assignee actively investigating solution independently 
+Waiting for Details: Awaiting customer clarification or additional information 
+Waiting for Customer: Solution provided, awaiting confirmation to close OR will auto-close after X days of no response 
+7. Queue Health Check
+
+Ensure no cases left unassigned or unacknowledged 
+Update all case statuses before end of day 
+Set reminders for follow-ups needed next morning 
+Update tracking spreadsheet with final status of all cases 
+
